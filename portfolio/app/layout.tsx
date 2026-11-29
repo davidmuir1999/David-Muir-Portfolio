@@ -15,9 +15,26 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const description =
+  "Software engineer in Edinburgh building secure, auditable web applications for fintech, pensions and healthcare in C#/.NET, TypeScript and React.";
+
 export const metadata: Metadata = {
-  title: "Portfolio by David Muir",
-  description: "Portfolio by David Muir",
+  metadataBase: new URL("https://dmuir.dev"),
+  title: "David Muir | Software Engineer",
+  description,
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "David Muir",
+    title: "David Muir | Software Engineer",
+    description,
+    locale: "en_GB",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "David Muir | Software Engineer",
+    description,
+  },
 };
 
 export default function RootLayout({

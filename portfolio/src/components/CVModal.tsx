@@ -70,11 +70,12 @@ export function CVModal({ isOpen, onClose }: CVModalProps) {
                 </div>
                 <div>
                   <h3 className="text-xl font-bold text-slate-900 dark:text-slate-100">David Muir - CV</h3>
-                  <p className="text-sm text-slate-500 dark:text-slate-400">Updated: April 2026</p>
+                  <p className="text-sm text-slate-500 dark:text-slate-400">Updated: November 2026</p>
                 </div>
               </div>
               <button 
                 onClick={onClose}
+                aria-label="Close CV preview"
                 className="p-2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors"
               >
                 <X size={20} />
@@ -88,9 +89,9 @@ export function CVModal({ isOpen, onClose }: CVModalProps) {
               className="p-6 md:p-8 space-y-6"
             >
               <motion.div variants={fadeInUp} className="space-y-4">
-                <h4 className="text-sm font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">Executive Summary</h4>
+                <h4 className="text-sm font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">Summary</h4>
                 <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
-                  Mid-Level Engineer specialising in React, Node.js, and C#/.NET ecosystems to build secure software for highly regulated HealthTech and FinTech industries. Leveraging a Master's in Biomedical Engineering to bridge the gap between complex compliance requirements and scalable technical execution.
+                  Software engineer with five years’ experience building web applications for regulated industries, mainly fintech and pensions, with earlier work on medical devices. I work across the stack in C#/.NET, TypeScript and React, and do my best work on products where security, auditability and accessibility matter. MEng Biomedical Engineering, First Class Honours.
                 </p>
               </motion.div>
 
@@ -98,20 +99,20 @@ export function CVModal({ isOpen, onClose }: CVModalProps) {
                 <motion.div variants={fadeInUp} className="space-y-3">
                   <h4 className="text-sm font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">Core Competencies</h4>
                   <ul className="space-y-2 text-sm text-slate-600 dark:text-slate-300">
-                    <li className="flex items-center gap-2"><CheckCircle2 size={14} className="text-emerald-500" /> GDPR & MHRA Compliance</li>
-                    <li className="flex items-center gap-2"><CheckCircle2 size={14} className="text-emerald-500" /> CI/CD</li>
-                    <li className="flex items-center gap-2"><CheckCircle2 size={14} className="text-emerald-500" /> Secure RBAC & E2E Encryption</li>
-                    <li className="flex items-center gap-2"><CheckCircle2 size={14} className="text-emerald-500" /> WCAG Accessibility Standards</li>
+                    <li className="flex items-center gap-2"><CheckCircle2 size={14} className="text-emerald-500" /> GDPR & MHRA compliance</li>
+                    <li className="flex items-center gap-2"><CheckCircle2 size={14} className="text-emerald-500" /> CI/CD with Azure DevOps</li>
+                    <li className="flex items-center gap-2"><CheckCircle2 size={14} className="text-emerald-500" /> RBAC, encryption & audit trails</li>
+                    <li className="flex items-center gap-2"><CheckCircle2 size={14} className="text-emerald-500" /> WCAG accessibility</li>
                   </ul>
                 </motion.div>
                 
                 <motion.div variants={fadeInUp} className="space-y-3">
-                  <h4 className="text-sm font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">Technical Arsenal</h4>
+                  <h4 className="text-sm font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">Technical Skills</h4>
                   <ul className="space-y-2 text-sm text-slate-600 dark:text-slate-300">
-                    <li className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-blue-500" /> TypeScript, React, Next.js, Jest</li>
-                    <li className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-emerald-500" /> C# (.NET), Node.js, PostgreSQL</li>
-                    <li className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-purple-500" /> Azure DevOps, Playwright, Vercel</li>
-                    <li className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-orange-500" /> Prisma ORM, GraphQL, WebSockets</li>
+                    <li className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-blue-500" /> TypeScript, React, Next.js, Storybook</li>
+                    <li className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-emerald-500" /> C#, ASP.NET Core, REST APIs</li>
+                    <li className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-purple-500" /> Azure, Jest, Playwright, Vercel</li>
+                    <li className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-orange-500" /> SQL Server, PostgreSQL, Cosmos DB, Prisma</li>
                   </ul>
                 </motion.div>
               </div>

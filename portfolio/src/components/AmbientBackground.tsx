@@ -1,13 +1,16 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 
 export function AmbientBackground() {
+  // Keep the glow but stop it drifting for people who ask for reduced motion
+  const reduceMotion = useReducedMotion();
+
   return (
     <div className="fixed inset-0 overflow-hidden pointer-events-none z-[-1]">
 
       <motion.div
-        animate={{
+        animate={reduceMotion ? undefined : {
           x: [0, 80, 0],
           y: [0, 40, 0],
           scale: [1, 1.1, 1],
@@ -21,7 +24,7 @@ export function AmbientBackground() {
       />
 
       <motion.div
-        animate={{
+        animate={reduceMotion ? undefined : {
           x: [0, -100, 0],
           y: [0, -50, 0],
           scale: [1, 1.2, 1],

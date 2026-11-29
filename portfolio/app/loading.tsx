@@ -3,9 +3,9 @@ export default function PortfolioLoading() {
       <div className="min-h-screen flex flex-col lg:flex-row w-full bg-slate-50 dark:bg-slate-950">
         
         <aside className="w-full lg:w-[30%] lg:fixed lg:top-0 lg:left-0 lg:h-screen p-8 lg:p-12 xl:p-16 flex flex-col justify-center overflow-y-auto z-10 border-r border-transparent lg:border-slate-200 lg:dark:border-slate-900">
-          <div className="flex flex-col items-center gap-6">
-            <div className="h-[280px] w-[280px] rounded-full bg-slate-200 dark:bg-slate-800 animate-pulse border-4 border-slate-100 dark:border-slate-900" />
-            <div className="h-10 w-32 rounded-full bg-slate-200 dark:bg-slate-800 animate-pulse" />
+          <div className="flex flex-col items-center gap-5">
+            <div className="h-48 w-48 lg:h-60 lg:w-60 rounded-full bg-slate-200 dark:bg-slate-800 animate-pulse border-4 border-slate-100 dark:border-slate-900" />
+            <div className="h-6 w-36 rounded-full bg-slate-200 dark:bg-slate-800 animate-pulse" />
           </div>
   
           <div className="flex flex-col items-center gap-4 mt-8 mb-6 text-center">

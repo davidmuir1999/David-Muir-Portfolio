@@ -222,6 +222,19 @@ const stack = [
 // Quotes are verbatim. Wrap a phrase in **double asterisks** to highlight it.
 const recommendations = [
   {
+    name: "James Silk",
+    title: "Senior Software Engineering Manager",
+    org: "Legado",
+    context: "Managed David at Legado",
+    featured: true,
+    paragraphs: [
+      "I managed David at Legado. He joined our engineering team as a front-end engineer in September 2026 and quickly became a valued member of the squad building our e-signature product.",
+      "What stood out most was how fast he got up to speed. Within a few weeks he was fixing production bugs and had **taken on a significant piece of platform work**: moving our client theming onto a new three-tier design token system. Few people on the team understood that area well. David worked through it carefully, migrating a series of client themes and retiring old ones, and he **became the person others went to with theming questions**.",
+      "He also showed he could **own work from start to finish**. He took a new feature for our eSign product, created clearly defined tickets ready for delivery and implemented the front and back end changes.",
+      "David communicates well. He asks direct questions when something is unclear, keeps people updated without being asked, and **raises technical concerns openly so the wider team can make good decisions**.",
+    ],
+  },
+  {
     name: "Milo Jones",
     title: "Senior Software Engineer",
     org: "Legado",
@@ -243,7 +256,7 @@ const recommendations = [
     ],
   },
   {
-    name: "Gillian Baker",
+    name: "Gillian Bell",
     title: "Product Lead",
     org: "Hymans Robertson",
     context: "Worked with David on member-facing apps",
